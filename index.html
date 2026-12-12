@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>화순군 생활정보 | 야간병원·약국 157곳 · 버스 17노선 · 축제·할인 한 장에</title>
+<title>화순군 생활정보 | 병의원·약국 157곳(약국 36) · 버스 17노선 · 축제·할인 한 장에</title>
 <meta name="description" content="화순 병의원·약국 157곳(약국 36), 마트·편의·전통시장 128곳, 운동·체육 67곳, 공원·키즈카페 23곳, 화순군청에서 차로 1~3시간 아이 나들이 56곳, 12월~2월 축제·공연·전시 16건, 12월 할인 브랜드 39개(화순 59개 지점), 화순 시내·군내버스 17개 노선 시간표까지 한 페이지에.">
 <meta name="keywords" content="화순군, 화순, 화순읍, 능주, 동복, 운주사, 화순적벽, 고인돌, 백아산, 화순 야간병원, 화순 소아과, 화순 시내버스, 화순 버스 시간표, 화순터미널, 아이랑 갈만한곳, 화순 축제, 키즈카페, 마트 휴무일, 화순 약국">
 <meta name="theme-color" content="#f5f6f2">
@@ -1594,7 +1594,6 @@ footer .fupd{margin:0 0 7px;font-size:11.3px;line-height:1.5;color:var(--muted2)
     <span class="fl"><span class="fdot"></span>화순군 생활정보 · 최종 업데이트 2026. 12. 12. · 카카오맵·공공데이터 교차확인</span>
     <span class="fright"><a class="frep-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSefxkluYM6Zz8fv6xk2s-F1BMDFyric_NjiFbKfHNaK-ny4jw/viewform?usp=pp_url&entry.1841348271=%ED%99%94%EC%88%9C%EA%B5%B0" target="_blank" rel="noopener" aria-label="정보 수정 제보 (새 탭, 구글 폼)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20.4h16"/><path d="M14.2 4.4a2.4 2.4 0 0 1 3.4 3.4L8.4 17H5v-3.4Z"/></svg>정보 수정 제보</a><span class="ftxt">지도 링크는 카카오맵·네이버지도로 연결됩니다 · <a href="#top" id="totop">맨 위로</a></span></span>
     <p class="fguide"><a href="./guide/">전체 목록 보기 →</a></p>
-    <p class="fnote">상단 할인정보 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
     <p class="fnote fnote-aff">상단 할인정보 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
     <p class="fnote" style="margin-top:4px">데이터 출처: 건강보험심사평가원 · 화순군 버스정보 · 카카오맵</p>
   </div>
@@ -1753,13 +1752,13 @@ footer .fupd{margin:0 0 7px;font-size:11.3px;line-height:1.5;color:var(--muted2)
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
 const ROUTE_NOS = ["200","200-1","216","217","217-1","218","218-1","318","318-1","1111","급행1003","177","215-1","216-1","218-2","220","228"];
-/* ── 동탄역(SRT)·수원역·수원터미널 출발 시외·고속·기차 (2026. 12. 12. 확인) ─────
-   · 출발 시각·운임은 SR(etk.srail.kr)·코레일·버스타고·코버스 조회(2026. 12. 12. 기준)를
-     대조해 정리한 참고값입니다. 요일·계절에 따라 달라질 수 있습니다.
-     요금은 2026. 10. 1. 시외·고속 9% 인상 반영값(개통 안내 요금은 각 노선 note에 함께 적음).
+/* ── 화순시외버스공용정류장 시외·고속 (2026. 12. 13. 확인) ─────
+   · 행선지·요금·소요·운행 횟수는 국토교통부 TAGO 운행 기록과 버스타고·코버스 조회를
+     대조해 정리한 참고값입니다. 화순은 시외버스 경유 정류장이라 출발 시각은 예매처에
+     '화순 출발'로 나오지 않습니다 — 터미널(061-374-2254) 안내를 확인하세요.
    · 실제 좌석·등급·요금은 예매 페이지에서 날짜와 시간을 골라 확인합니다. */
 const TERM_INFO = {"name":"화순시외버스공용정류장 (터미널코드 586)","addr":"화순군 화순읍 시장길 7 (삼천리 738)","tel":"061-374-2254 (터미널 안내)","date":"2026. 12. 12."};
-const TERM_ROUTES = [{"id":"hs-0","dest":"서울(호남)","kind":"고속","fare":"34,300원(우등)","dur":"약 4시간","times":["10:00","17:00"],"note":"금호고속 · 장성·정안휴게소 경유 · 하루 2회","book":"kobus","srch":"서울 호남"},{"id":"hs-1","dest":"광주(유스퀘어)","kind":"시외","fare":"2,500~3,200원","dur":"약 35분","times":[],"note":"하루 19회 · 첫차 07:30 · 배차가 짧아 광주 갈 때 가장 편합니다","book":"bustago","srch":"광주 유스퀘어"},{"id":"hs-2","dest":"고흥","kind":"시외","fare":"13,700~17,800원","dur":"약 1시간 9분","times":[],"note":"하루 17회 · 첫차 06:30 · 출발 시각은 예매처 확인","book":"bustago","srch":"고흥"},{"id":"hs-3","dest":"벌교","kind":"시외","fare":"8,300~10,800원","dur":"약 49분","times":[],"note":"하루 17회 · 첫차 06:30 · 보성 방면과 같은 차량","book":"bustago","srch":"벌교"},{"id":"hs-4","dest":"과역","kind":"시외","fare":"11,400~14,900원","dur":"약 59분","times":[],"note":"하루 17회 · 첫차 06:30","book":"bustago","srch":"과역"},{"id":"hs-5","dest":"녹동","kind":"시외","fare":"16,300~21,200원","dur":"약 1시간 20분","times":[],"note":"하루 17회 · 첫차 07:20","book":"bustago","srch":"녹동"},{"id":"hs-6","dest":"보성","kind":"시외","fare":"8,000원","dur":"약 37분","times":[],"note":"하루 1회 · 출발 시각은 예매처 확인","book":"bustago","srch":"보성"},{"id":"hs-7","dest":"율포","kind":"시외","fare":"10,200원","dur":"약 44분","times":[],"note":"하루 1회 · 복내 경유","book":"bustago","srch":"율포"},{"id":"hs-8","dest":"장흥","kind":"시외","fare":"9,000원","dur":"약 50분","times":[],"note":"하루 1회 · 출발 시각은 예매처 확인","book":"bustago","srch":"장흥"},{"id":"hs-9","dest":"관산","kind":"시외","fare":"11,800원","dur":"약 1시간 4분","times":[],"note":"하루 1회","book":"bustago","srch":"관산"},{"id":"hs-10","dest":"소록도","kind":"시외","fare":"17,000~22,200원","dur":"약 1시간 26분","times":[],"note":"하루 3회 · 첫차 08:05","book":"bustago","srch":"소록도"}];
+const TERM_ROUTES = [{"id":"hs-0","dest":"서울(호남)","kind":"고속","fare":"34,300원(우등)","dur":"약 4시간","times":["10:00","17:00"],"note":"금호고속 · 장성·정안휴게소 경유 · 하루 2회","book":"kobus","srch":"서울 호남"},{"id":"hs-1","dest":"광주(유스퀘어)","kind":"시외","fare":"2,500~3,200원","dur":"약 35분","times":[],"note":"하루 19회 · 첫차 07:30 · 배차가 짧아 광주 갈 때 가장 편합니다","book":"bustago","srch":"광주 유스퀘어"},{"id":"hs-2","dest":"고흥","kind":"시외","fare":"13,700~17,800원","dur":"약 1시간 9분","times":[],"note":"하루 17회 · 첫차 06:30 · 시각은 터미널·예매처 확인","book":"bustago","srch":"고흥"},{"id":"hs-3","dest":"벌교","kind":"시외","fare":"8,300~10,800원","dur":"약 49분","times":[],"note":"하루 17회 · 첫차 06:30 · 보성 방면과 같은 차량","book":"bustago","srch":"벌교"},{"id":"hs-4","dest":"과역","kind":"시외","fare":"11,400~14,900원","dur":"약 59분","times":[],"note":"하루 17회 · 첫차 06:30","book":"bustago","srch":"과역"},{"id":"hs-5","dest":"녹동","kind":"시외","fare":"16,300~21,200원","dur":"약 1시간 20분","times":[],"note":"하루 17회 · 첫차 07:20","book":"bustago","srch":"녹동"},{"id":"hs-6","dest":"보성","kind":"시외","fare":"8,000원","dur":"약 37분","times":[],"note":"하루 1회 · 시각은 터미널·예매처 확인","book":"bustago","srch":"보성"},{"id":"hs-7","dest":"율포","kind":"시외","fare":"10,200원","dur":"약 44분","times":[],"note":"하루 1회 · 복내 경유","book":"bustago","srch":"율포"},{"id":"hs-8","dest":"장흥","kind":"시외","fare":"9,000원","dur":"약 50분","times":[],"note":"하루 1회 · 시각은 터미널·예매처 확인","book":"bustago","srch":"장흥"},{"id":"hs-9","dest":"관산","kind":"시외","fare":"11,800원","dur":"약 1시간 4분","times":[],"note":"하루 1회","book":"bustago","srch":"관산"},{"id":"hs-10","dest":"소록도","kind":"시외","fare":"17,000~22,200원","dur":"약 1시간 26분","times":[],"note":"하루 3회 · 첫차 08:05","book":"bustago","srch":"소록도"}];
 const TERM_BOOK = {
   kobus: 'https://www.kobus.co.kr/mrs/rotinf.do',
   bustago: 'https://www.bustago.or.kr/newweb/kr/ticket/ticket.do',
@@ -1876,7 +1875,7 @@ const TIERS = [
   { id:'clinic',  label:'🏥 병의원·약국',  sm:'🏥 병의원·약국',   icon:'medical', cat:'clinic', cats:['clinic','pharm'],
     subs:[['night','🌙 야간진료'],['holiday','🗓 일·공휴일 진료'],['소아청소년과','소아청소년과'],['내과·가정의학과','내과·가정의학과'],['이비인후과','이비인후과'],
           ['정형외과·외과','정형외과·외과'],['산부인과','산부인과'],['피부과·비뇨기과·신경과','피부과·비뇨기과·신경과'],
-          ['일반의원','일반의원'],['치과','치과'],['한의원·한방','한의원·한방'],['안과·기타 전문과','안과·기타'],['종합병원·응급','종합병원·응급'],['병원·요양병원','병원·요양병원'],['약국','약국']] },
+          ['일반의원','일반의원'],['보건기관','보건기관'],['치과','치과'],['한의원·한방','한의원·한방'],['안과·기타 전문과','안과·기타'],['종합병원·응급','종합병원·응급'],['병원·요양병원','병원·요양병원'],['약국','약국']] },
   { id:'mart',    label:'🛒 마트·편의',    sm:'🛒 마트·편의',   icon:'mart', cat:'mart',
     subs:[['대형마트·슈퍼','대형마트·슈퍼'],['동네마트·식자재','동네마트·식자재'],['전통시장','전통시장'],['편의점','편의점'],['생활·편의','생활·편의']] },
   { id:'fitness', label:'💪 운동·체육',    sm:'💪 운동·체육',   icon:'fitness', cat:'fit',
@@ -2708,7 +2707,7 @@ function termCard(r){
   const groupHtml = g => {
     const its = shownOf(g);
     const body = its.length ? its.map(chip).join('')
-      : `<span class="tt none">${TERM_ST.band === 'all' ? '출발 시각은 예매처 확인' : '이 시간대 출발 없음'}</span>`;
+      : `<span class="tt none">${TERM_ST.band === 'all' ? '화순 경유 — 시각은 터미널 확인' : '이 시간대 출발 없음'}</span>`;
     const head = (g.d || g.p)
       ? `<p class="tdir-h">${g.d ? `<span class="tdir-t${g.d === '하행' ? ' down' : ''}">${termEsc(g.d)}</span>` : ''}${g.p ? `<span class="tdir-p">${termEsc(g.p)}</span>` : ''}</p>`
       : '';
@@ -5607,6 +5606,10 @@ main{padding-top:9px;padding-bottom:30px}
             }
             holder.appendChild(gb);
           }
+          /* 위치 안내문(#geomsg)은 검색줄 안으로 옮겨 살린다 — 조회 실패·시간 초과 안내가 함께 사라지지 않게 (2026-12-13) */
+          var gm = document.getElementById('geomsg');
+          var sr = document.getElementById('searchrow');
+          if (gm && sr) sr.appendChild(gm);
           if (gr.parentNode) gr.parentNode.removeChild(gr);
         }
       }catch(e){}

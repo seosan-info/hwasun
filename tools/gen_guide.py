@@ -1821,13 +1821,13 @@ def _routes_sections(bus, site_name=""):
         rows = []
         for r in tr:
             times = r.get("times")
-            when = " · ".join(str(x) for x in times) if isinstance(times, list) and times else "출발 시각은 예매처 확인"
+            when = " · ".join(str(x) for x in times) if isinstance(times, list) and times else "경유 정류장 · 터미널 확인"
             url = books.get(r.get("book")) or ""
             link = (f'<a href="{esc(url)}" target="_blank" rel="nofollow noopener">{esc(book_label.get(r.get("book"), "예매"))} 예매</a>'
                     if url else "")
             rows.append([r.get("dest"), r.get("kind"), r.get("dur"), r.get("fare"), when, link, r.get("note")])
         secs.append(("시외·고속·공항·기차 노선",
-                     "동탄역·병점역·수원역·수원터미널에서 출발하는 노선입니다. 요금과 출발 시각은 좌석 등급·운행일마다 달라 표에는 \"예매처 확인\"으로 적었습니다. 예매 링크에서 날짜와 시간을 골라 실제 요금·시각을 확인하세요.",
+                     "화순시외버스공용정류장에서 출발하는 노선입니다. 화순은 시외버스가 서는 경유 정류장이라 예매처에 '화순 출발' 시각이 따로 나오지 않습니다. 아래 운행 횟수·첫차는 국토교통부(TAGO) 운행 기록 기준이고, 실제 출발 시각은 터미널(061-374-2254)이나 예매처의 출발지 시각을 함께 확인하세요. 요금은 좌석 등급에 따라 달라 표에 \"예매처 확인\"으로 적은 칸이 있습니다.",
                      _table(["행선지", "구분", "소요", "요금", "출발 시각", "예매", "비고"], rows, raw_cols=(6,))))
     elif tr:
         rows = []
