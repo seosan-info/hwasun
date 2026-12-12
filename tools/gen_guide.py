@@ -2037,8 +2037,12 @@ def update_sitemap(repo: Path, base: str, paths, lastmod: str, dry=False):
     for u, lm in others:
         lines.append("  <url>\n")
         lines.append(f"    <loc>{u}</loc>\n")
-        if lm:
+        if u.rstrip("/") == base.rstrip("/") and lastmod:      # 메인 URL 은 이번 기준일로
+            lines.append(f"    <lastmod>{lastmod}</lastmod>\n")
+        elif lm:
             lines.append(f"    <lastmod>{lm.group(1)}</lastmod>\n")
+        elif lastmod:
+            lines.append(f"    <lastmod>{lastmod}</lastmod>\n")
         lines.append("  </url>\n")
     for p in paths:
         lines.append("  <url>\n")
